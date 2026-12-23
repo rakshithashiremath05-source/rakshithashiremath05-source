@@ -48,6 +48,7 @@ Building precision analog and mixed-signal layouts — where matching, symmetry 
 | [**Portfolio Website**](https://rakshithashiremath05-source.github.io/rakshitha-portfolio/) | My analog layout work, projects and experience |
 | [**Virtuoso SKILL Scripts**](https://github.com/rakshithashiremath05-source/virtuoso-skill-scripts) | Cadence Virtuoso utilities — local body-connection checker and routing-length measurement |
 | **Matching Pattern Gradient Checker** | Generates device placement patterns and checks first- and second-order gradient cancellation |
+| [**Silicon Diaries**](https://rakshithashiremath05-source.github.io/silicon-diaries/) | My VLSI blog — semiconductor physics, floorplanning, routing, verification, fabrication and packaging |
 
 ## REAL WORK. REAL IMPACT.
 
